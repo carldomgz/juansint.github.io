@@ -100,7 +100,7 @@ const html = `<!doctype html>
 <body>
   <canvas width="${WIDTH * 2}" height="${HEIGHT * 2}" style="width:${WIDTH}px;height:${HEIGHT}px"></canvas>
   <div class="text">
-    <div class="eyebrow">juansint.github.io</div>
+    <div class="eyebrow">carldomgz.github.io</div>
     <h1>Juan Carlos<br>Domínguez</h1>
     <div class="rule"></div>
     <p>Desarrollador web · Madrid</p>

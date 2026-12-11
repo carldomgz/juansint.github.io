@@ -1,8 +1,8 @@
 [
   {
-    "name": "juansint.github.io",
+    "name": "carldomgz.github.io",
     "description": "",
-    "url": "https://github.com/Juansint/juansint.github.io",
+    "url": "https://github.com/carldomgz/carldomgz.github.io",
     "homepageUrl": "",
     "primaryLanguage": {
       "name": "HTML"
@@ -12,9 +12,9 @@
     "updatedAt": "2026-10-27T11:52:00Z"
   },
   {
-    "name": "Juansint",
+    "name": "carldomgz",
     "description": "Perfil de GitHub",
-    "url": "https://github.com/Juansint/Juansint",
+    "url": "https://github.com/carldomgz/carldomgz",
     "homepageUrl": "",
     "primaryLanguage": null,
     "isFork": false,
@@ -24,7 +24,7 @@
   {
     "name": "tutor-website",
     "description": "Landing page responsive para una plataforma de cursos en vídeo, con HTML, CSS y JavaScript.",
-    "url": "https://github.com/Juansint/tutor-website",
+    "url": "https://github.com/carldomgz/tutor-website",
     "homepageUrl": "https://tutor-website-weld-xi.vercel.app",
     "primaryLanguage": {
       "name": "HTML"
@@ -36,7 +36,7 @@
   {
     "name": "Lumina-Creative",
     "description": "Web multipágina para una agencia creativa, maquetada con HTML y CSS.",
-    "url": "https://github.com/Juansint/Lumina-Creative",
+    "url": "https://github.com/carldomgz/Lumina-Creative",
     "homepageUrl": "",
     "primaryLanguage": {
       "name": "HTML"
@@ -48,7 +48,7 @@
   {
     "name": "Leno",
     "description": "Landing page de una app de productividad, responsive con HTML, CSS y JavaScript.",
-    "url": "https://github.com/Juansint/Leno",
+    "url": "https://github.com/carldomgz/Leno",
     "homepageUrl": "https://leno-sigma.vercel.app",
     "primaryLanguage": {
       "name": "HTML"
@@ -60,7 +60,7 @@
   {
     "name": "PIG-GAME",
     "description": "Juego de dados para dos jugadores en JavaScript vanilla: DOM, estado y eventos.",
-    "url": "https://github.com/Juansint/PIG-GAME",
+    "url": "https://github.com/carldomgz/PIG-GAME",
     "homepageUrl": "https://pig-game-three-sandy.vercel.app",
     "primaryLanguage": {
       "name": "JavaScript"

@@ -154,7 +154,7 @@
     grid.textContent = '';
     var msg = el('p', 'projects__status', 'No he podido cargar los proyectos. Puedes verlos directamente en ');
     var a = el('a', null, 'GitHub');
-    a.href = 'https://github.com/Juansint?tab=repositories';
+    a.href = 'https://github.com/carldomgz?tab=repositories';
     msg.appendChild(a);
     msg.appendChild(document.createTextNode('.'));
     grid.appendChild(msg);
